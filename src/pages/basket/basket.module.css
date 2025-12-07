@@ -1,0 +1,286 @@
+/* Header */
+.pageHeader {
+  width: 97%;
+  margin: 0 auto;
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pageTitle {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.backLink {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #282828;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Main Content */
+.basketContent {
+  width: 97%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Cart Items */
+.cartItemsContainer {
+  display: flex;
+  flex-direction: column;
+  width: 880px;
+  height: auto;
+}
+
+.emptyMessage {
+  font-size: 64px;
+  font-weight: 700;
+  text-align: center;
+  margin: 50px 0;
+}
+
+.cartItem {
+  width: 880px;
+  height: 180px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(221, 221, 221, 1);
+}
+
+.itemImage {
+  width: 200px;
+  max-height: 170px;
+  border-right: 1px solid rgba(221, 221, 221, 1);
+  padding: 5px;
+  object-fit: contain;
+}
+
+.itemDetails {
+  flex-grow: 1;
+  width: 200px;
+  margin-left: 32px;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 26px;
+  margin-top: 32px;
+}
+
+.itemTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.removeButton {
+  margin-right: 32px;
+  width: 24px;
+  height: 24px;
+  color: black;
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.itemControls {
+  display: flex;
+  align-items: center;
+  width: 516px;
+  height: 58px;
+  margin-top: 32px;
+}
+
+.quantityControls {
+  display: flex;
+  width: 200px;
+  height: 58px;
+}
+
+.quantityButton {
+  flex: 1;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  color: #8b8b8b;
+  background: none;
+  font-size: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantityValue {
+  width: 80px;
+  height: 100%;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  color: #8b8b8b;
+  background: none;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.itemPrice {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: left;
+  margin-left: 32px;
+  margin-right: 16px;
+}
+
+/* Order Summary */
+.orderSummary {
+  width: 800px;
+  height: 582px;
+  border-radius: 10px;
+  background-color: rgba(241, 243, 244, 1);
+  margin-left: 32px;
+  padding: 32px;
+}
+
+.summaryTitle {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.itemsCount {
+  color: rgba(139, 139, 139, 1);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 52px;
+  margin-bottom: 30px;
+}
+
+.totalSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.totalLabel {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.totalAmount {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Order Form */
+.orderFormContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.orderForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.formInput {
+  width: 100%;
+  height: 58px;
+  border-radius: 5px;
+  border: 1px solid rgba(221, 221, 221, 1);
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.formInput::placeholder {
+  color: #8b8b8b;
+}
+
+.submitButton {
+  width: 100%;
+  height: 58px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.disabledButton {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Modal */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 90%;
+}
+
+.modalTitle {
+  margin-bottom: 20px;
+  color: #339933;
+}
+
+.modalText {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.modalButton {
+  padding: 12px 30px;
+  background-color: #339933;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modalButton:hover {
+  background-color: #2d862d;
+}

@@ -1,0 +1,139 @@
+.productContainer {
+  width: 97%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.imageSection {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageSection img {
+  width: 70%;
+  border-radius: 12px;
+}
+
+.infoSection {
+  width: 50%;
+}
+
+.productTitle {
+  font-weight: 700;
+  font-size: 40px;
+}
+
+.priceContainer {
+  display: flex;
+  position: relative;
+  width: fit-content;
+  margin-top: 40px;
+  align-items: flex-end;
+}
+
+.priceRow {
+  display: flex;
+  align-items: flex-end;
+}
+
+.discountedPrice {
+  font-weight: 700;
+  font-size: 64px;
+}
+
+.originalPrice {
+  font-weight: 500;
+  font-size: 40px;
+  text-decoration: line-through;
+  color: #8b8b8b;
+  margin-left: 20px;
+  margin-right: 60px;
+}
+
+.regularPrice {
+  font-weight: 700;
+  font-size: 64px;
+}
+
+.discountBadge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 4px 8px;
+  background-color: #339933;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.actionContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.quantitySelector {
+  border: 1px solid #8b8b8b;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  width: fit-content;
+}
+
+.quantityButton,
+.quantityValue {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: pointer;
+}
+
+.quantityButton {
+  border: 1px solid #8b8b8b;
+  border-radius: 6px;
+}
+
+.quantityValue {
+  width: 66px;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.addToCartButton {
+  padding: 16px 128px;
+  border-radius: 6px;
+  background-color: #339933;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 70px;
+  user-select: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.descriptionSection {
+  margin-top: 30px;
+}
+
+.descriptionTitle {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.descriptionText {
+  margin-top: 15px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
